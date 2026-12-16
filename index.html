@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Why Use (Why)</title>
+  <meta name="description" content="Official Privacy Policy for Why Use (Why) Android Digital Wellbeing Utility (com.why.wellbeing). 100% local, zero network permission, zero data collection." />
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas: #F6F4FB;
+      --surface: #FFFFFF;
+      --surface-soft: #EFEBF8;
+      --outline: #E6DFF3;
+      --ink: #161026;
+      --muted: #665B7E;
+      --primary: #6D28D9;
+      --primary-deep: #34116A;
+      --primary-container: #EDE8FD;
+      --primary-on-container: #4C1D95;
+      --positive: #0E7C5C;
+      --positive-bg: #E5F5EF;
+      --radius-card: 20px;
+      --radius-hero: 24px;
+      --radius-md: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246, 244, 251, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--outline);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-pill {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      color: var(--muted);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      background: var(--surface-soft);
+      color: var(--ink);
+    }
+
+    .nav-pill.active {
+      background: var(--primary-container);
+      color: var(--primary-on-container);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #34116A 0%, #531CA8 52%, #6D28D9 100%);
+      border-radius: var(--radius-hero);
+      padding: 28px;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .badge-verified {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      color: #FFFFFF;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #6EE7B7;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 15px;
+      max-width: 650px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    .meta-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #EDE9FE;
+      padding: 5px 11px;
+      border-radius: 10px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .summary-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .summary-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .summary-value.positive {
+      color: var(--positive);
+    }
+
+    .summary-desc {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: var(--radius-card);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary-on-container);
+      background: var(--primary-container);
+      padding: 4px 9px;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .section-head h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .policy-card p,
+    .policy-card li {
+      font-size: 14.5px;
+      color: #362C4D;
+    }
+
+    .policy-card ul {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .callout-positive {
+      background: var(--positive-bg);
+      border: 1px solid rgba(14, 124, 92, 0.22);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      color: #0B4F3B;
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .callout-positive strong {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      color: var(--positive);
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      background: var(--surface-soft);
+      color: var(--primary-on-container);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .footer {
+      margin-top: 8px;
+      padding-top: 20px;
+      border-top: 1px solid var(--outline);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 22px 18px;
+      }
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+      .policy-card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <img src="/logo.svg" alt="Why Use Logo" />
+        <div class="brand-text">
+          <span class="brand-name">Why Use</span>
+          <span class="brand-sub">Mindful Short-Video Utility</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a class="nav-pill active" href="/">Privacy Policy</a>
+        <a class="nav-pill" href="/terms">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="hero-brand">
+          <img src="/logo.svg" alt="Why Use App Icon" />
+          <div>
+            <div style="font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#DDD6FE; font-weight:600;">Official Privacy Policy</div>
+            <h1>Why Use (Why)</h1>
+          </div>
+        </div>
+        <span class="badge-verified">
+          <span class="badge-dot" aria-hidden="true"></span>
+          100% Local · Zero Data Collection
+        </span>
+      </div>
+
+      <p>
+        Why Use (also displayed in-app as <strong>Why</strong>) is an offline-first digital wellbeing utility built to help you pause and limit short-form video doomscrolling. All counters, intention checks, schedules, and insights stay strictly on your device.
+      </p>
+
+      <div class="hero-meta">
+        <span class="meta-chip">Effective: December 16, 2026</span>
+        <span class="meta-chip">Package: com.why.wellbeing</span>
+        <span class="meta-chip">INTERNET Permission: None</span>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Privacy Summary">
+      <article class="summary-card">
+        <span class="summary-kicker">Data Collected</span>
+        <span class="summary-value positive">Zero Personal Data</span>
+        <span class="summary-desc">No accounts, no trackers, no ad IDs, and no cloud uploads.</span>
+      </article>
+      <article class="summary-card">
+        <span class="summary-kicker">Data Shared</span>
+        <span class="summary-value positive">None (0 Parties)</span>
+        <span class="summary-desc">We never sell, rent, or share any data with third parties.</span>
+      </article>
+      <article class="summary-card">
+        <span class="summary-kicker">Network Access</span>
+        <span class="summary-value">Strictly Offline</span>
+        <span class="summary-desc">No <code>INTERNET</code> permission exists in the app manifest.</span>
+      </article>
+    </section>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Effective Date &amp; Scope</h2>
+      </div>
+      <p>
+        This Privacy Policy applies to the <strong>Why Use (Why)</strong> Android application (package identifier <code>com.why.wellbeing</code>), effective <strong>December 16, 2026</strong>. Why Use is engineered as a 100% local digital wellbeing and focus utility so that every session record, focus schedule, and usage metric remains privately inside your device’s own storage sandbox.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Zero Data Collection, Zero Sharing &amp; Zero Network Access</h2>
+      </div>
+      <p>
+        Why Use collects, transmits, sells, or shares <strong>ZERO</strong> personal information, behavioral analytics, crash telemetry, advertising identifiers, or browsing history.
+      </p>
+      <ul>
+        <li><strong>No Third-Party SDKs or Parties:</strong> We do not integrate any advertising networks, analytics SDKs, or cloud crash reporters. Zero data is shared with any external party.</li>
+        <li><strong>Technical Guarantee:</strong> The application intentionally omits <code>android.permission.INTERNET</code> from <code>AndroidManifest.xml</code>, making outbound network transmission technically impossible.</li>
+        <li><strong>Private On-Device Storage:</strong> All counts, app rules, and focus schedules remain exclusively inside Android’s private Room SQLite database (<code>why_database.db</code>) and Preferences DataStore (<code>why_preferences</code>).</li>
+      </ul>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Prominent Disclosure of AccessibilityService API</h2>
+      </div>
+      <p>
+        To operate as an automated short-video limiter, Why Use requests the optional Android <code>AccessibilityService</code> permission only after displaying a clear in-app disclosure. Why Use utilizes <code>AccessibilityService</code> <strong>SOLELY on-device</strong> for the following core user-facing features:
+      </p>
+      <ul>
+        <li><strong>Foreground App Detection:</strong> Detecting when user-selected apps (such as Instagram or YouTube) enter the foreground so your Intention Gate, Mindful Breath Pause, or Cooldown Lockout can appear.</li>
+        <li><strong>Short-Video Surface Identification:</strong> Inspecting structural UI view IDs (such as Reels or Shorts player containers) solely to count watched short-video swipes or perform a surgical back navigation when you enable <em>Block Reels/Shorts Only</em>.</li>
+        <li><strong>Focus Shield Enforcement:</strong> Applying your scheduled Morning Clarity, Bedtime Wind-Down, or Deep Focus Lockout rules locally.</li>
+      </ul>
+      <div class="callout-positive">
+        <strong>Strict Accessibility Safeguard</strong>
+        Why Use NEVER reads private messages, passwords, editable form inputs, credit card details, emails, notifications, or media content. Accessibility signals are never logged to disk as text and are never transmitted off your device.
+      </div>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Other Sensitive Android Permissions</h2>
+      </div>
+      <ul>
+        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to render the draggable floating session counter pill, Intention Modal, Mindful Pause, Zombie-Scroll warning banner, and Cooldown Lockout screen.</li>
+        <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Used locally to improve foreground session boundary accuracy. Never shared or uploaded.</li>
+        <li><strong>Device Administrator (<code>BIND_DEVICE_ADMIN</code>, Optional):</strong> Activated only if you explicitly enable <em>Prevent Uninstall in Cooldown</em> inside Anti-Cheat Strict Mode. Why Use requests zero device-wipe, lock, or password policies.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used on Android 13+ solely to display the quiet local foreground monitor indicator.</li>
+      </ul>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Data Retention, User Controls &amp; Deletion</h2>
+      </div>
+      <p>
+        Because Why Use operates without servers or accounts, you hold full ownership of your data at all times:
+      </p>
+      <ul>
+        <li><strong>Export Anytime:</strong> Export your local session history directly to a standard CSV file via Android’s document picker (zero storage permissions required).</li>
+        <li><strong>Instant Local Wipe:</strong> Tap <em>Erase All Local Data</em> inside the in-app Security &amp; Data Center (with double confirmation) or uninstall Why Use to permanently remove all stored records from your phone.</li>
+      </ul>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">06</span>
+        <h2>Children’s Privacy, Policy Updates &amp; Contact</h2>
+      </div>
+      <p>
+        Why Use is not directed to children under 13 and does not knowingly collect personal information from anyone. Because no personal data is collected, there is no remote profile or user database. Any updates to this Privacy Policy will be reflected on this page and in app updates with a revised effective date.
+      </p>
+      <p>
+        For privacy questions or support, contact: <a href="mailto:support@whywellbeing.app" style="color:var(--primary); font-weight:600; text-decoration:none;">support@whywellbeing.app</a>
+      </p>
+    </article>
+
+    <footer class="footer">
+      <span>&copy; 2026 Why Use (com.why.wellbeing) · 100% Local &amp; Offline</span>
+      <div style="display:flex; gap:16px;">
+        <a href="/">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

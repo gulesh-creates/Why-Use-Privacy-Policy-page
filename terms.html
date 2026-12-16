@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions — Why Use (Why)</title>
+  <meta name="description" content="Terms and Conditions for Why Use (Why) Android Digital Wellbeing Utility (com.why.wellbeing)." />
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas: #F6F4FB;
+      --surface: #FFFFFF;
+      --outline: #E6DFF3;
+      --ink: #161026;
+      --muted: #665B7E;
+      --primary: #6D28D9;
+      --primary-container: #EDE8FD;
+      --primary-on-container: #4C1D95;
+      --radius-card: 20px;
+      --radius-hero: 24px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246, 244, 251, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--outline);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand img { width: 34px; height: 34px; border-radius: 9px; display: block; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav-links { display: flex; align-items: center; gap: 8px; }
+    .nav-pill {
+      text-decoration: none; font-size: 13px; font-weight: 600; padding: 7px 14px;
+      border-radius: 999px; color: var(--muted);
+    }
+    .nav-pill.active { background: var(--primary-container); color: var(--primary-on-container); }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #34116A 0%, #531CA8 52%, #6D28D9 100%);
+      border-radius: var(--radius-hero);
+      padding: 28px;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-brand { display: flex; align-items: center; gap: 14px; }
+    .hero-brand img { width: 48px; height: 48px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.25); }
+    .hero h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(24px, 4vw, 32px); font-weight: 700; letter-spacing: -0.025em; }
+    .hero p { color: rgba(255,255,255,0.84); font-size: 14.5px; }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: var(--radius-card);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .section-head { display: flex; align-items: center; gap: 12px; }
+    .section-num {
+      font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600;
+      color: var(--primary-on-container); background: var(--primary-container);
+      padding: 4px 9px; border-radius: 8px;
+    }
+    .section-head h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; font-weight: 700; color: var(--ink); }
+    .policy-card p { font-size: 14.5px; color: #362C4D; }
+
+    .footer {
+      margin-top: 8px; padding-top: 20px; border-top: 1px solid var(--outline);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; font-size: 13px; color: var(--muted);
+    }
+    .footer a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <img src="/logo.svg" alt="Why Use Logo" />
+        <div class="brand-text">
+          <span class="brand-name">Why Use</span>
+          <span class="brand-sub">Mindful Short-Video Utility</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a class="nav-pill" href="/">Privacy Policy</a>
+        <a class="nav-pill active" href="/terms">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-brand">
+        <img src="/logo.svg" alt="Why Use App Icon" />
+        <div>
+          <div style="font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#DDD6FE; font-weight:600;">User Agreement</div>
+          <h1>Terms &amp; Conditions</h1>
+        </div>
+      </div>
+      <p>Effective December 16, 2026 · Applies to Why Use (com.why.wellbeing)</p>
+    </section>
+
+    <article class="policy-card">
+      <div class="section-head"><span class="section-num">01</span><h2>Acceptance of Terms</h2></div>
+      <p>By installing or using the Why Use (Why) Android application, you agree to these Terms &amp; Conditions and the Privacy Policy. If you do not agree, do not enable the accessibility or overlay services and uninstall the application.</p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head"><span class="section-num">02</span><h2>Nature of Service (Digital Wellbeing Aid)</h2></div>
+      <p>Why Use is a personal self-regulation and productivity utility designed to help you observe and limit short-form video consumption. Why Use is NOT a medical device, mental health treatment, or clinical addiction therapy tool.</p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head"><span class="section-num">03</span><h2>Voluntary Strict Mode &amp; Device Admin Consent</h2></div>
+      <p>Enabling Anti-Cheat Strict Mode, Cooldown Lockouts, Morning/Bedtime Shields, or Device Admin protection is entirely voluntary. Active cooldowns intentionally restrict access to selected apps, and emergency access requires completing your chosen friction challenge (30s Wait, Mental Math, or Quote Typing). You may deactivate Device Admin anytime in Android Settings &rarr; Security &rarr; Device Admin Apps when not locked.</p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head"><span class="section-num">04</span><h2>Third-Party Apps Disclaimer</h2></div>
+      <p>Why Use is an independent utility not affiliated with, endorsed by, or sponsored by Instagram (Meta Platforms, Inc.), YouTube (Google LLC), or any other third-party app developer. Updates to third-party app interfaces may temporarily affect Reels or Shorts detection until Why Use is updated.</p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head"><span class="section-num">05</span><h2>Intellectual Property &amp; Commercial License</h2></div>
+      <p>All Why Use source code, design tokens, brand assets, and copy remain the property of the publisher. You are granted a personal, revocable, non-transferable license to run the application for personal wellbeing.</p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head"><span class="section-num">06</span><h2>Limitation of Liability &amp; &lsquo;As-Is&rsquo; Warranty</h2></div>
+      <p>Why Use is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo; without warranties of uninterrupted blocking across all device manufacturers and OEM battery managers (including Samsung, Xiaomi/MIUI, OnePlus, Vivo, and Realme). The publisher is not liable for missed notifications or delayed access to blocked third-party apps during user-configured cooldowns.</p>
+    </article>
+
+    <footer class="footer">
+      <span>&copy; 2026 Why Use (com.why.wellbeing)</span>
+      <div style="display:flex; gap:16px;">
+        <a href="/">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
